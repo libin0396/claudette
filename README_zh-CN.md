@@ -47,6 +47,10 @@ ln -s "$(command -v claudette)" ~/bin/claude    # 此目录需在 PATH 中，且
 像往常一样运行 `claude` 即可。[使用说明](docs/zh-CN/usage.md)介绍 claudette 特有的用法和注意事项。[宿主（host）](docs/zh-CN/hosts.md)介绍如何让 T3 Code、Paseo、ACP 客户端或 Agent SDK 程序使用它。
 
 <a id="development"></a>
+## 本机桌面 MVP（此 fork）
+
+单个聊天窗口选择本机项目和 SSH 主机，并处理单次工具审批。远端部署方式不变。见 [桌面版说明](desktop/README.md)。
+
 ## 开发
 
 [测试](docs/zh-CN/testing.md#development)一文介绍如何构建、测试和发布 claudette。

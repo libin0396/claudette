@@ -61,6 +61,11 @@ Run `claude` as you always do. [Usage](docs/usage.md) covers what's specific to 
 to watch out for. [Hosts](docs/hosts.md) explains how to point T3 Code, Paseo, an ACP client or an
 Agent SDK program at it.
 
+## Local desktop MVP (this fork)
+
+A single chat window for a local project, an SSH host, and one-time tool approvals. It launches the
+existing Claudette client; the remote setup is unchanged. See [Claudette Desktop](desktop/README.md).
+
 ## Development
 
 [Testing](docs/testing.md#development) describes how to build, test and release claudette.
