@@ -2,5 +2,3 @@ node_modules/
 dist/
 target/
 promo/
-
-__pycache__/
